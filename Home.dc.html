@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-12B9SSLP99"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-12B9SSLP99');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Christiana Rakow | eLearning Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#0C2140;color:#fff;font-family:'Plus Jakarta Sans',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#F2C439;text-decoration:none}
+a:hover{color:#fff}
+a:focus-visible,button:focus-visible{outline:2px solid #F2C439;outline-offset:3px}
+</style>
+<script src="./image-slot.js"></script>
+</helmet>
+<dc-import name="SiteNav" active="home" hint-size="100%,76px"></dc-import>
+
+<sc-if value="{{ wideHero }}" hint-placeholder-val="{{ true }}">
+<section data-screen-label="Hero" style="position:relative;height:min(54vw,691px);background:#0C2140;color:#fff;overflow:hidden">
+<div style="position:absolute;inset:0;background:#F2C439;clip-path:polygon(calc(50% + 0.421 * min(100%,1280px) + 10px) 0,100% 0,100% 100%,calc(50% - 0.059 * min(100%,1280px) + 10px) 100%)"></div>
+<div style="position:absolute;inset:0;background-color:#163566;background-image:linear-gradient(rgba(242,196,57,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(242,196,57,.22) 1px,transparent 1px);background-size:24px 24px;background-position:-1px -1px;clip-path:polygon(calc(50% + 0.429 * min(100%,1280px) + 10px) 0,100% 0,100% 100%,calc(50% - 0.051 * min(100%,1280px) + 10px) 100%)"></div>
+<div style="position:absolute;top:0;bottom:0;left:calc(50% - 0.429 * min(100%,1280px));width:calc(0.44 * min(100%,1280px));display:flex;flex-direction:column;justify-content:center;gap:22px">
+<div style="display:flex;flex-direction:column;gap:12px"><div style="font-size:14px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#F2C439">Technical Instructional Designer</div><span style="width:72px;height:3px;background:#F2C439"></span></div>
+<h1 style="margin:0;font-size:min(5.4vw,69px);line-height:1.04;font-weight:800;letter-spacing:-.03em;text-wrap:balance">Turning technical complexity <span style="color:#F2C439">into learning that sticks.</span></h1>
+<p style="margin:0;font-size:clamp(15px,1.7vw,20px);line-height:1.5;color:#dbe3f0;max-width:460px;text-wrap:pretty">Technical training, instructional design, and AI-powered development that transforms expertise into understanding.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a href="#work" style="display:flex;align-items:center;gap:14px;padding:15px 24px;background:#F2C439;color:#0C2140;font-weight:700;font-size:16px;border-radius:4px" style-hover="background:#ffd75e;color:#0C2140">Explore My Work <span>›</span></a>
+<button onClick="{{ openContact }}" style="font:inherit;font-weight:700;font-size:16px;cursor:pointer;padding:13px 24px;background:transparent;color:#fff;border:2px solid #F2C439;border-radius:4px" style-hover="background:rgba(242,196,57,.12)">Let's Connect</button>
+</div>
+</div>
+<div style="position:absolute;bottom:0;right:calc(50% - 0.545 * min(100%,1280px) - 10px);width:calc(0.52 * min(100%,1280px));aspect-ratio:520/480;overflow:hidden"><img src="assets/headshot-cutout-clean.png" alt="Christiana Rakow" style="position:absolute;width:156.9%;max-width:none;left:-45.1%;top:-21.3%"></div>
+</section>
+</sc-if>
+<sc-if value="{{ narrowHero }}" hint-placeholder-val="{{ false }}">
+<section data-screen-label="Hero" style="background:#0C2140;color:#fff">
+<div style="padding:48px 24px 40px;display:flex;flex-direction:column;gap:22px">
+<div style="display:flex;flex-direction:column;gap:12px"><div style="font-size:14px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#F2C439">Technical Instructional Designer</div><span style="width:72px;height:3px;background:#F2C439"></span></div>
+<h1 style="margin:0;font-size:clamp(36px,9vw,52px);line-height:1.04;font-weight:800;letter-spacing:-.03em;text-wrap:balance">Turning technical complexity <span style="color:#F2C439">into learning that sticks.</span></h1>
+<p style="margin:0;font-size:17px;line-height:1.5;color:#dbe3f0;max-width:460px;text-wrap:pretty">Technical training, instructional design, and AI-powered development that transforms expertise into understanding.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a href="#work" style="display:flex;align-items:center;gap:14px;padding:15px 24px;background:#F2C439;color:#0C2140;font-weight:700;font-size:16px;border-radius:4px" style-hover="background:#ffd75e;color:#0C2140">Explore My Work <span>›</span></a>
+<button onClick="{{ openContact }}" style="font:inherit;font-weight:700;font-size:16px;cursor:pointer;padding:13px 24px;background:transparent;color:#fff;border:2px solid #F2C439;border-radius:4px" style-hover="background:rgba(242,196,57,.12)">Let's Connect</button>
+</div>
+</div>
+<div style="position:relative;border-top:6px solid #F2C439;background-color:#163566;background-image:linear-gradient(rgba(242,196,57,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(242,196,57,.22) 1px,transparent 1px);background-size:24px 24px;background-position:-1px -1px">
+<div style="position:relative;width:min(100%,520px);margin:0 auto;aspect-ratio:520/480;overflow:hidden"><img src="assets/headshot-cutout-clean.png" alt="Christiana Rakow" style="position:absolute;width:156.9%;max-width:none;left:-45.1%;top:-21.3%"></div>
+</div>
+</section>
+</sc-if>
+
+<section data-screen-label="Right questions" style="background:#F2C439;color:#0C2140">
+<div style="max-width:1200px;margin:0 auto;padding:88px 40px;display:flex;flex-direction:column;gap:44px">
+<div style="display:flex;flex-direction:column;gap:18px;max-width:900px"><span data-spark-mark="dark" style="display:block;width:16px;height:4px;background:rgba(12,33,64,.3)"></span><h2 style="margin:0;font-size:clamp(32px,4vw,52px);line-height:1.08;font-weight:800;letter-spacing:-.025em;text-wrap:balance">The right learning solution starts with asking the right questions.</h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px">
+<div style="background:#0C2140;color:#fff;padding:26px;border-radius:6px;display:flex;flex-direction:column;gap:18px"><span style="font-size:14px;font-weight:800;color:#F2C439">01</span><span style="font-size:21px;font-weight:700;line-height:1.3">What needs to improve?</span></div>
+<div style="background:#0C2140;color:#fff;padding:26px;border-radius:6px;display:flex;flex-direction:column;gap:18px"><span style="font-size:14px;font-weight:800;color:#F2C439">02</span><span style="font-size:21px;font-weight:700;line-height:1.3">What do people need to do differently?</span></div>
+<div style="background:#0C2140;color:#fff;padding:26px;border-radius:6px;display:flex;flex-direction:column;gap:18px"><span style="font-size:14px;font-weight:800;color:#F2C439">03</span><span style="font-size:21px;font-weight:700;line-height:1.3">What is standing in their way?</span></div>
+<div style="background:#0C2140;color:#fff;padding:26px;border-radius:6px;display:flex;flex-direction:column;gap:18px"><span style="font-size:14px;font-weight:800;color:#F2C439">04</span><span style="font-size:21px;font-weight:700;line-height:1.3">And what will help them succeed?</span></div>
+</div>
+<p style="margin:0;font-size:20px;line-height:1.6;max-width:820px;font-weight:500;text-wrap:pretty">I can help your organization tackle complex performance challenges, from uncovering the real problem and selecting the right instructional approach to designing and developing the solution.</p>
+</div>
+</section>
+
+<section data-screen-label="Development" style="background:#0C2140">
+<div style="max-width:1200px;margin:0 auto;padding:96px 40px;display:flex;flex-wrap:wrap;gap:48px 64px;align-items:flex-start">
+<div style="flex:1 1 340px;display:flex;flex-direction:column;gap:18px"><span data-spark-mark="" style="display:block;width:16px;height:4px;background:rgba(242,196,57,.35)"></span><h2 style="margin:0;font-size:clamp(34px,4.2vw,56px);line-height:1.02;font-weight:800;letter-spacing:-.03em">Development is where I <span style="color:#F2C439">thrive.</span></h2>
+<div style="display:flex;flex-wrap:wrap;gap:8px;padding-top:12px"><span style="font-size:14px;font-weight:600;padding:8px 12px;border-radius:4px;background:#1b3a6b">Articulate Storyline</span><span style="font-size:14px;font-weight:600;padding:8px 12px;border-radius:4px;background:#1b3a6b">JavaScript</span><span style="font-size:14px;font-weight:600;padding:8px 12px;border-radius:4px;background:#1b3a6b">Unity</span><span style="font-size:14px;font-weight:600;padding:8px 12px;border-radius:4px;background:#1b3a6b">AI</span></div>
+</div>
+<div style="flex:1.4 1 460px;display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-size:20px;line-height:1.6;color:#dbe3f0;text-wrap:pretty">I enjoy pushing beyond the limitations of standard tools by creating custom interactions in Articulate Storyline, extending functionality with JavaScript, and developing immersive simulations in Unity.</p>
+<p style="margin:0;font-size:20px;line-height:1.6;color:#dbe3f0;text-wrap:pretty">I'm continually expanding my skills in AI and emerging learning technologies, giving your team more options for solving training challenges.</p>
+<div style="background:#132d55;border:1px solid rgba(242,196,57,.35);border-radius:6px;padding:24px 26px;display:flex;flex-direction:column;gap:10px"><div style="font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#F2C439">Current project</div><p style="margin:0;font-size:18px;line-height:1.55;text-wrap:pretty">My current project is a Unity-based VR reef assessment simulation where learners explore an underwater environment, document observations, and evaluate their findings.</p></div>
+</div>
+</div>
+</section>
+
+<section id="work" data-screen-label="Portfolio" style="background:#FBF4E2;color:#0C2140;scroll-margin-top:76px">
+<div style="max-width:1200px;margin:0 auto;padding:96px 40px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:18px"><span data-spark-mark="dark" style="display:block;width:16px;height:4px;background:rgba(12,33,64,.25)"></span><div style="font-size:14px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#0C2140">Portfolio</div><h2 style="margin:0;font-size:clamp(34px,4.2vw,56px);line-height:1.02;font-weight:800;letter-spacing:-.03em">Selected projects</h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:28px">
+<a href="Silent-Hunter.dc.html" style="display:flex;flex-direction:column;background:#fff;color:#0C2140;border-radius:8px;overflow:hidden;border:2px solid #0C2140" style-hover="color:#0C2140;transform:translateY(-4px);box-shadow:8px 8px 0 #F2C439">
+<img src="assets/sh-assessment.png" alt="Silent Hunter final assessment with circular graph and bearing rate graph" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-bottom:2px solid #0C2140">
+<div style="padding:30px;display:flex;flex-direction:column;gap:14px;flex:1">
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span style="font-size:13px;font-weight:700;padding:6px 10px;border-radius:4px;background:#F2C439;color:#0C2140">Interactive</span><span style="font-size:13px;font-weight:600;padding:6px 10px;border-radius:4px;background:#e3e8f1;color:#0C2140">Storyline · JavaScript · Claude</span></div>
+<h3 style="margin:0;font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1">Silent Hunter</h3>
+<p style="margin:0;font-size:18px;line-height:1.5;color:#33435f">Reading a Bearing Rate Graph on a Submarine</p>
+<div style="margin-top:auto;padding-top:16px;display:flex;justify-content:space-between;font-weight:700;color:#0C2140">Learn More<span>→</span></div>
+</div>
+</a>
+<a href="Safe-Rides.dc.html" style="display:flex;flex-direction:column;background:#fff;color:#0C2140;border-radius:8px;overflow:hidden;border:2px solid #0C2140" style-hover="color:#0C2140;transform:translateY(-4px);box-shadow:8px 8px 0 #F2C439">
+<img src="assets/sr-title.png" alt="Safe Rides title screen" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-bottom:2px solid #0C2140">
+<div style="padding:30px;display:flex;flex-direction:column;gap:14px;flex:1">
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span style="font-size:13px;font-weight:700;padding:6px 10px;border-radius:4px;background:#F2C439;color:#0C2140">Scenario-based</span><span style="font-size:13px;font-weight:600;padding:6px 10px;border-radius:4px;background:#e3e8f1;color:#0C2140">Storyline · Midjourney · Photoshop</span></div>
+<h3 style="margin:0;font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1">Safe Rides</h3>
+<p style="margin:0;font-size:18px;line-height:1.5;color:#33435f">Essential Taxi Safety Tips</p>
+<div style="margin-top:auto;padding-top:16px;display:flex;justify-content:space-between;font-weight:700;color:#0C2140">Learn More<span>→</span></div>
+</div>
+</a>
+</div>
+</div>
+</section>
+
+<section data-screen-label="Specialty" style="background:#F2C439;color:#0C2140">
+<div style="max-width:1200px;margin:0 auto;padding:96px 40px;display:flex;flex-wrap:wrap;gap:40px 64px">
+<div style="flex:1 1 400px;display:flex;flex-direction:column;gap:18px"><span data-spark-mark="dark" style="display:block;width:16px;height:4px;background:rgba(12,33,64,.25)"></span><h2 style="margin:0;font-size:clamp(28px,3.2vw,40px);line-height:1.15;font-weight:800;letter-spacing:-.02em;text-wrap:balance">My specialty is making complex technical topics understandable and turning them into interactive learning experiences.</h2></div>
+<p style="flex:1 1 400px;margin:0;font-size:19px;line-height:1.65;text-wrap:pretty">With a background in aerospace engineering, STEM education, and instructional design, I bring a unique combination of technical understanding, instructional strategy, and hands-on development expertise. I can work with complex subject matter, explain it in plain language, and build sophisticated solutions that give learners opportunities to practice and apply what they have learned.</p>
+</div>
+</section>
+
+<section data-screen-label="What I bring" style="background:#FBF4E2;color:#0C2140">
+<div style="max-width:1200px;margin:0 auto;padding:96px 40px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:18px"><span data-spark-mark="dark" style="display:block;width:16px;height:4px;background:rgba(12,33,64,.25)"></span><h2 style="margin:0;font-size:clamp(34px,4.2vw,56px);line-height:1.02;font-weight:800;letter-spacing:-.03em">What I bring to your team:</h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px">
+<div style="background:#F2C439;color:#0C2140;padding:24px;border-radius:6px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:170px"><span style="font-size:14px;font-weight:800">01</span><span style="font-size:18px;font-weight:700;line-height:1.35">Performance-focused instructional design and needs analysis</span></div>
+<div style="background:#0C2140;color:#fff;padding:24px;border-radius:6px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:170px"><span style="font-size:14px;font-weight:800;color:#F2C439">02</span><span style="font-size:18px;font-weight:700;line-height:1.35">Technical training and curriculum development</span></div>
+<div style="background:#F2C439;color:#0C2140;padding:24px;border-radius:6px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:170px"><span style="font-size:14px;font-weight:800">03</span><span style="font-size:18px;font-weight:700;line-height:1.35">Interactive eLearning, scenarios, and simulations</span></div>
+<div style="background:#0C2140;color:#fff;padding:24px;border-radius:6px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:170px"><span style="font-size:14px;font-weight:800;color:#F2C439">04</span><span style="font-size:18px;font-weight:700;line-height:1.35">Articulate Storyline, custom JavaScript</span></div>
+<div style="background:#F2C439;color:#0C2140;padding:24px;border-radius:6px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:170px"><span style="font-size:14px;font-weight:800">05</span><span style="font-size:18px;font-weight:700;line-height:1.35">AI-assisted development and workflow automation</span></div>
+</div>
+</div>
+</section>
+
+<section data-screen-label="Testimonials" style="background:#132d55">
+<div style="max-width:1200px;margin:0 auto;padding:96px 40px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:18px"><span data-spark-mark="" style="display:block;width:16px;height:4px;background:rgba(242,196,57,.35)"></span><div style="font-size:14px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#F2C439">Testimonials</div><h2 style="margin:0;font-size:clamp(34px,4.2vw,56px);line-height:1.02;font-weight:800;letter-spacing:-.03em">What people are saying</h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;align-items:start">
+<figure style="margin:0;background:#0C2140;border-radius:8px;border-top:4px solid #F2C439;padding:30px;display:flex;flex-direction:column;gap:24px">
+<span style="font-size:56px;line-height:.5;font-weight:800;color:#F2C439;padding-top:18px">“</span>
+<blockquote style="margin:0;font-size:16px;line-height:1.65;color:#dbe3f0;text-wrap:pretty">Christiana is the instructional designer that everyone wants on their team: she is comfortable working with highly technical subject matter and turning it into an engaging, approachable learning experience. I had the pleasure of seeing her complete a technical training on sonar systems, and it amazed me how quickly I was able to learn new concepts that I previously knew nothing about. The custom, intentional interactions that she designed helped me learn significantly more quickly than if I were relying on text alone. If you're looking for an instructional designer who can convert complex material into learning experiences that actually work, look no further than Christiana.</blockquote>
+<figcaption style="display:flex;gap:14px;align-items:center;padding-top:20px;border-top:1px solid rgba(255,255,255,.14)"><div style="width:52px;height:52px;flex:none;border-radius:50%;overflow:hidden;border:2px solid #F2C439;background:#1b3a6b"><img src="assets/t-devlin.png" alt="Devlin Peck" style="display:block;width:100%;height:100%;object-fit:cover"></div><span style="display:flex;flex-direction:column;gap:3px"><b style="font-size:16px">Devlin Peck</b><span style="font-size:14px;color:#c9d3e4">Founder, Peck Academy for Instructional Design</span></span></figcaption>
+</figure>
+<figure style="margin:0;background:#0C2140;border-radius:8px;border-top:4px solid #F2C439;padding:30px;display:flex;flex-direction:column;gap:24px">
+<span style="font-size:56px;line-height:.5;font-weight:800;color:#F2C439;padding-top:18px">“</span>
+<blockquote style="margin:0;font-size:16px;line-height:1.65;color:#dbe3f0;text-wrap:pretty">Christiana brings a strong sense of realistic storytelling to her work, making even complex content feel relevant, approachable, and easy to consume for learners. She isn’t afraid to dive into new technologies to create the best possible learning experience, including thoughtfully using AI-generated visuals and building an impressive, technically sophisticated project. She also demonstrates a clear ability to handle sensitive topics with care, balancing empathy and clarity to create respectful, learner-centered experiences. Another one of her standout strengths is her ability to translate highly technical information into clear, learner-friendly content without oversimplifying. She’s a pleasure to collaborate with and consistently implements feedback to strengthen the effectiveness of her learning designs. Christiana is a great ID to have on your team or project.</blockquote>
+<figcaption style="display:flex;gap:14px;align-items:center;padding-top:20px;border-top:1px solid rgba(255,255,255,.14)"><div style="width:52px;height:52px;flex:none;border-radius:50%;overflow:hidden;border:2px solid #F2C439;background:#1b3a6b"><img src="assets/t-sabrina.png" alt="Sabrina Gonzales" style="display:block;width:100%;height:100%;object-fit:cover"></div><span style="display:flex;flex-direction:column;gap:3px"><b style="font-size:16px">Sabrina Gonzales</b><span style="font-size:14px;color:#c9d3e4">Learning Experience Designer</span></span></figcaption>
+</figure>
+<figure style="margin:0;background:#0C2140;border-radius:8px;border-top:4px solid #F2C439;padding:30px;display:flex;flex-direction:column;gap:24px">
+<span style="font-size:56px;line-height:.5;font-weight:800;color:#F2C439;padding-top:18px">“</span>
+<blockquote style="margin:0;font-size:16px;line-height:1.65;color:#dbe3f0;text-wrap:pretty">Christiana designs creative, learner-centered solutions for real behavior change -- not just information delivery. She uses research-backed practices to identify learning gaps and create meaningful solutions that improve real-world performance. She’s a lifelong learner with a growth mindset who soaks up new information and uses it to transform her projects into meaningful, practical solutions. Christiana is a collaborative partner who brings clarity to complex, technical topics for non-technical audiences. Every conversation with her leaves you learning something new, energized, inspired, and ready to do better work.</blockquote>
+<figcaption style="display:flex;gap:14px;align-items:center;padding-top:20px;border-top:1px solid rgba(255,255,255,.14)"><div style="width:52px;height:52px;flex:none;border-radius:50%;overflow:hidden;border:2px solid #F2C439;background:#1b3a6b"><img src="assets/t-amy.png" alt="Amy Pluto" style="display:block;width:100%;height:100%;object-fit:cover"></div><span style="display:flex;flex-direction:column;gap:3px"><b style="font-size:16px">Amy Pluto</b><span style="font-size:14px;color:#c9d3e4">Instructional Design Specialist at GeekSI</span></span></figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section data-screen-label="Closing CTA" style="background:#F2C439;color:#0C2140">
+<div style="max-width:1200px;margin:0 auto;padding:96px 40px;display:flex;flex-direction:column;gap:40px">
+<span data-spark-mark="dark" style="display:block;width:16px;height:4px;background:rgba(12,33,64,.3)"></span>
+<p style="margin:0;font-size:clamp(28px,3.4vw,44px);line-height:1.2;font-weight:800;letter-spacing:-.02em;max-width:1000px;text-wrap:pretty">I bring the instructional design judgment to identify the right solution, the technical understanding to make complex subjects accessible, and the development skills to build it.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px">
+<button onClick="{{ openContact }}" style="font:inherit;font-weight:700;font-size:17px;cursor:pointer;padding:17px 30px;background:#0C2140;color:#fff;border:none;border-radius:4px" style-hover="background:#1b3a6b">Let's Connect!</button>
+<a href="https://www.linkedin.com/in/christiana-rakow" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:10px;padding:15px 26px;border:2px solid #0C2140;color:#0C2140;font-weight:700;font-size:17px;border-radius:4px" style-hover="background:#0C2140;color:#F2C439">LinkedIn ↗<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"> (opens in new tab)</span></a>
+</div>
+</div>
+</section>
+
+<footer style="background:#0C2140;border-top:1px solid rgba(242,196,57,.25)">
+<div style="max-width:1200px;margin:0 auto;padding:28px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:14px;color:#c9d3e4"><span>Christiana Rakow</span><div style="display:flex;gap:24px"><a href="Home.dc.html#work">Portfolio</a><a href="About.dc.html">About</a><a href="https://www.linkedin.com/in/christiana-rakow" target="_blank" rel="noopener noreferrer">LinkedIn<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"> (opens in new tab)</span></a></div></div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { w: typeof window !== 'undefined' ? window.innerWidth : 1200 };
+  componentDidMount() { import('./spark.js').then(m => { this._c = m.initSpark(); }); this._r = () => this.setState({ w: window.innerWidth }); window.addEventListener('resize', this._r); }
+  componentWillUnmount() { this._c && this._c(); window.removeEventListener('resize', this._r); }
+  renderVals() { const wide = this.state.w >= 820; return { wideHero: wide, narrowHero: !wide, openContact: () => window.dispatchEvent(new Event('open-contact')) }; }
+}
+</script>
+</body>
+</html>
