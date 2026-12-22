@@ -24,6 +24,6 @@ Optional: put CloudFront in front of the bucket for HTTPS and a custom domain.
 Files:
 - index.html          forwards visitors to Home.dc.html
 - Home / About / Silent-Hunter / Safe-Rides .dc.html   the pages
-- SiteNav.dc.html     menu + contact pop-up (Jotform 251305157664153), loaded by every page
+- SiteNav.dc.html     menu + contact pop-up (sends to Google Apps Script), loaded by every page
 - support.js, spark.js, image-slot.js   scripts the pages need
 - assets/             all images
